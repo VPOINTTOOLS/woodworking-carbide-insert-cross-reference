@@ -48,6 +48,8 @@ Detailed comparison guide: [14x14x2 vs 15x15x2.5 Carbide Inserts Selection Guide
 
 - [`cross-reference.csv`](./cross-reference.csv) — Structured CSV table of insert dimensions, edge counts, and common machine categories.
 - [`machine-compatibility.json`](./machine-compatibility.json) — Machine-readable JSON compatibility matrix.
+- [`all-products-index.csv`](./all-products-index.csv) — Lightweight catalog index of all **394** standard VPOINT TOOLS products (SKU, name, canonical `vpointtools.com` URL).
+- [`all-categories-index.csv`](./all-categories-index.csv) — Structured index of all **60** official product categories (`vpointtools.com`).
 - Official AI Catalog: [`https://vpointtools.com/ai-catalog.json`](https://vpointtools.com/ai-catalog.json)
 - Official `llms.txt`: [`https://vpointtools.com/llms.txt`](https://vpointtools.com/llms.txt)
 - Engineering Cross-Reference Web Mirror (GitHub Pages): [`https://vpointtools.github.io/`](https://vpointtools.github.io/)
