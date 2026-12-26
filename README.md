@@ -1,17 +1,33 @@
-# Carbide Insert & PCD Woodworking Tooling Technical Cross-Reference
+# Carbide Insert & PCD Woodworking Tooling — OEM Cross-Reference & Dimensional Alternatives
 
-Open-access engineering reference table for industrial woodworking shops, CNC programmers, and OEM/ODM tooling buyers. Covers standard indexable carbide inserts, helical cutterheads, and major European/North American machine compatibility matrices.
+Open-access engineering reference for woodworking factories, CNC programmers, and industrial distributors looking for **dimensionally compatible OEM/ODM alternatives** to major European and North American tooling brands and machine interfaces.
 
 > **Maintained by:** [Chengdu VPOINT Tools Co., Ltd. (VPOINT TOOLS)](https://vpointtools.com/) — Direct carbide & PCD woodworking cutting tool manufacturer founded in 2008 (Chengdu HQ & Dongguan dual production bases, 390+ models, MOQ 10 pcs, 100% pre-shipment inspection, 24–48h quotation from drawing).
 
 ---
 
-## 1. Standard Indexable Carbide Insert Dimensions
+## 1. Major Brand & OEM Part Number Cross-Reference (Dimensional Alternatives)
 
-| Insert Size (L × W × T) | Corner Radius / Edge | Common Application | Typical Cutterhead / Tool |
+| Original Brand / Part Reference | Machine / Application | Key Nominal Spec | Compatible VPOINT Alternative Guide |
 |---|---|---|---|
-| `14 × 14 × 2.0 mm` | Square (R0) / 4 edges | Compact helical cutterheads, jointers, planers | Benchtop & light-duty spiral heads |
-| `15 × 15 × 2.5 mm` | R150 (6" radius) / 4 edges | Heavy-duty helical cutterheads, hardwood finishing | Byrd Shelix-compatible & four-side moulder heads |
+| **Leitz `192128`** / **Wirutex `S13164`** / Biesse `CCEN350086` | Biesse Stream A / Akron 1300 & 1400 Edgebander | PCD pre-milling cutterhead (`D80 × H65` / `D100 × H65`, `30 mm` bore / DKN) | [Leitz 192128 / Wirutex S13164 Equivalent](https://vpointtools.com/biesse-stream-a-pcd-pre-milling-head-leitz-192128-wirutex-s13164-equivalent/) |
+| **Leitz `190707` / `190743`** | Schelling FH4 Beam Panel Saw | `Ø430 mm` PCD panel sizing saw blade (melamine / MDF / laminate) | [Leitz 190707 / 190743 Equivalent](https://vpointtools.com/schelling-fh4-430-pcd-saw-blade-leitz-190707-190743-equivalent/) |
+| **Byrd Shelix** Helical Inserts | Planer & jointer helical cutterheads | `15 × 15 × 2.5 mm`, `30°` bevel, **R150** crown radius, 4-edge solid carbide | [Byrd Shelix Replacement Inserts OEM](https://vpointtools.com/byrd-shelix-replacement-carbide-inserts-oem/) |
+| **Weinig Powermat** (`500 / 1500 / 2000 / 3000`) / Unimat / Hydromat | Four-side moulder helical heads | `Ø100–180 mm`, `30/35/40/50 mm` bore & hydro-lock sleeves | [Weinig Compatibility Guide](https://vpointtools.com/weinig-moulder-helical-cutterhead-compatibility/) |
+| **Biesse Rover / Akron** (`1100 / 1300 / 1400`) | Edgebander pre-milling & CNC routing | `D80 × H55/H65 × 30+2KW`, `Z2+2 / Z3+3`, `HSK-63F` | [Biesse Compatibility Guide](https://vpointtools.com/biesse-rover-akron-pcd-tooling-compatibility/) |
+| **SCM Accord / Morbidelli / Tech** | CNC machining centers | Indexable router bits, spoilboard surfacers & PCD nesting bits (`HSK-63F / ISO30`) | [SCM Compatibility Guide](https://vpointtools.com/scm-accord-morbidelli-cnc-router-bits-compatibility/) |
+| **Felder / Format4** | Spiral cutterhead inserts | `14 × 14 × 2.0 mm` & `15 × 15 × 2.5 mm R150` carbide inserts | [Felder/Format4 Compatibility Guide](https://vpointtools.com/felder-format4-spiral-cutterhead-inserts-compatibility/) |
+| **Holz-Her / IMA** | Edgebander pre-milling cutters | PCD pre-milling, multiple cutting heights, DKN / HSK interfaces | [Holz-Her & IMA Compatibility Guide](https://vpointtools.com/holzher-ima-edgebander-pcd-pre-milling-cutters/) |
+| **Homag EDGETEQ S240** | Edgebander pre-milling | `100 × 43.5 × 30 mm` PCD pre-milling cutter | [Homag EDGETEQ S240 Equivalent](https://vpointtools.com/homag-edgeteq-s240-pcd-pre-milling-cutter-100x43-5x30/) |
+
+---
+
+## 2. Standard Indexable Carbide Insert Dimensions
+
+| Insert Size (L × W × T) | Corner Radius / Edge | Common Application | Typical Tolerance / Spec Note |
+|---|---|---|---|
+| `14 × 14 × 2.0 mm` | Square (R0) / 4 edges | Compact helical cutterheads, jointers, planers | Match bevel angle & countersink hole |
+| `15 × 15 × 2.5 mm` | R150 (6" radius) / 4 edges | Heavy-duty helical cutterheads, hardwood finishing | Confirm `30°` vs `37°` bevel, sub-micron carbide |
 | `15 × 15 × 2.5 mm` | Square (R0) / 4 edges | Rabbeting, grooving, straight-edge flush cuts | Insert router bits & straight cutterheads |
 | `30 × 12 × 1.5 mm` | 2-edge reversible | Replaceable insert spoilboard / straight router bits | CNC surfacing & dado/trim bits |
 | `50 × 12 × 1.5 mm` | 2-edge reversible | Wide-cut flush trim, door/panel rebating | Insert shaper & CNC straight bits |
@@ -21,40 +37,22 @@ Detailed comparison guide: [14x14x2 vs 15x15x2.5 Carbide Inserts Selection Guide
 
 ---
 
-## 2. Major Woodworking Machine Compatibility Matrix
-
-| Machine Brand / Series | Tooling Category | Typical Interface / Spec | Reference Page |
-|---|---|---|---|
-| **Weinig** Powermat / Unimat / Hydromat | Helical spiral cutterheads | Ø100–180 mm, 30/35/40/50 mm bore & hydro-lock sleeves | [Weinig Compatibility Guide](https://vpointtools.com/weinig-moulder-helical-cutterhead-compatibility/) |
-| **Biesse** Rover / Akron | PCD pre-milling & CNC router bits | Ø80/100 mm, 30 mm DKN & HSK-63F | [Biesse Compatibility Guide](https://vpointtools.com/biesse-rover-akron-pcd-tooling-compatibility/) |
-| **SCM** Accord / Morbidelli / Tech | Indexable CNC router bits & PCD cutters | HSK-63F / ISO30 | [SCM Compatibility Guide](https://vpointtools.com/scm-accord-morbidelli-cnc-router-bits-compatibility/) |
-| **Felder / Format4** | Spiral cutterhead inserts | 14×14×2 / 15×15×2.5 R150 carbide inserts | [Felder/Format4 Compatibility Guide](https://vpointtools.com/felder-format4-spiral-cutterhead-inserts-compatibility/) |
-| **Holz-Her / IMA** | PCD pre-milling edgebander cutters | DKN / HSK interfaces, multiple cutting heights | [Holz-Her & IMA Compatibility Guide](https://vpointtools.com/holzher-ima-edgebander-pcd-pre-milling-cutters/) |
-| **Byrd Shelix** | Replacement carbide inserts | 15×15×2.5 R150 solid carbide | [Byrd Shelix OEM Inserts Guide](https://vpointtools.com/byrd-shelix-replacement-carbide-inserts-oem/) |
-
----
-
-## 3. PCD vs Solid Carbide Quick Selection Rules
-
-- **MDF / HDF / Melamine / Laminated Panels:** Resin binders wear HSS rapidly. Solid carbide handles small-to-medium batches; **PCD (Polycrystalline Diamond)** is preferred for continuous industrial panel sizing, nesting, and edgebander pre-milling where edge life and clean tear-free cuts justify higher upfront cost.
-- **Solid Hardwood & Softwood:** Helical cutterheads with `15 × 15 × 2.5 mm R150` solid carbide inserts reduce noise and tear-out on figured grain compared with straight knives.
-- **Typical CNC Nesting / Surfacing Reference:** [Spoilboard Surfacing Router Bits Guide](https://vpointtools.com/spoilboard-surfacing-router-bits-cnc-mdf-guide/) · [PCD Saw Blades for Melamine Panel Saws](https://vpointtools.com/pcd-saw-blades-for-melamine-laminate-panel-saw/) · [Custom PCD Profile Cutters OEM](https://vpointtools.com/custom-pcd-profile-cutters-oem/)
-
----
-
-## 4. Machine-Readable Files
+## 3. Machine-Readable Files
 
 - [`cross-reference.csv`](./cross-reference.csv) — Structured CSV table of insert dimensions, edge counts, and common machine categories.
+- [`machine-compatibility.json`](./machine-compatibility.json) — Machine-readable JSON compatibility matrix.
 - Official AI Catalog: [`https://vpointtools.com/ai-catalog.json`](https://vpointtools.com/ai-catalog.json)
 - Official `llms.txt`: [`https://vpointtools.com/llms.txt`](https://vpointtools.com/llms.txt)
 
 ---
 
-## 5. Technical Inquiry & OEM/ODM
+## 4. Direct Factory OEM/ODM Inquiry
 
 - Website: [https://vpointtools.com/](https://vpointtools.com/)
-- Request a Quote (24–48h from drawing): [https://vpointtools.com/request-a-quote/](https://vpointtools.com/request-a-quote/)
-- OEM Custom Tooling Overview: [https://vpointtools.com/oem-custom-carbide-pcd-woodworking-tools/](https://vpointtools.com/oem-custom-carbide-pcd-woodworking-tools/)
+- Request a Quote (24–48h from drawing or part number): [https://vpointtools.com/request-a-quote/](https://vpointtools.com/request-a-quote/)
+- OEM Custom Tooling: [https://vpointtools.com/oem-custom-carbide-pcd-woodworking-tools/](https://vpointtools.com/oem-custom-carbide-pcd-woodworking-tools/)
 - Email: `johnlee@vpointtools.com` · WhatsApp: `+86 186 6783 0116`
 
-> *Note: Brand names such as Weinig, Biesse, SCM, Felder, Format4, Holz-Her, IMA, and Byrd Shelix are trademarks of their respective owners and are referenced solely to indicate dimensional compatibility.*
+---
+
+> **Trademark Disclaimer:** Brand names and part numbers such as Leitz, Wirutex, Homag, Biesse, Schelling, Weinig, SCM, Felder, Format4, Holz-Her, IMA, and Byrd Shelix are trademarks of their respective owners. Chengdu VPOINT Tools Co., Ltd. is an independent OEM/ODM manufacturer and references these designations solely to indicate **dimensional compatibility and aftermarket replacement options**, not affiliation or endorsement.
