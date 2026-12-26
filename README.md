@@ -10,7 +10,7 @@ Open-access engineering reference for woodworking factories, CNC programmers, an
 
 | Original Brand / Part Reference | Machine / Application | Key Nominal Spec | Compatible VPOINT Alternative Guide |
 |---|---|---|---|
-| **Leitz `192128`** / **Wirutex `S13164`** / Biesse `CCEN350086` | Biesse Stream A / Akron 1300 & 1400 Edgebander | PCD pre-milling cutterhead (`D80 × H65` / `D100 × H65`, `30 mm` bore / DKN) | [Leitz 192128 / Wirutex S13164 Equivalent](https://vpointtools.com/biesse-stream-a-pcd-pre-milling-head-leitz-192128-wirutex-s13164-equivalent/) |
+| **Leitz `192128`** / **Wirutex `S13164`** / Biesse `CSEN350086` | Biesse Stream A / Akron 1300 & 1400 Edgebander | PCD pre-milling cutterhead (`D80 × H65` / `D100 × H65`, `30 mm` bore / DKN) | [Leitz 192128 / Wirutex S13164 Equivalent](https://vpointtools.com/biesse-stream-a-pcd-pre-milling-head-leitz-192128-wirutex-s13164-equivalent/) |
 | **Leitz `190707` / `190743`** | Schelling FH4 Beam Panel Saw | `Ø430 mm` PCD panel sizing saw blade (melamine / MDF / laminate) | [Leitz 190707 / 190743 Equivalent](https://vpointtools.com/schelling-fh4-430-pcd-saw-blade-leitz-190707-190743-equivalent/) |
 | **Byrd Shelix** Helical Inserts | Planer & jointer helical cutterheads | `15 × 15 × 2.5 mm`, `30°` bevel, **R150** crown radius, 4-edge solid carbide | [Byrd Shelix Replacement Inserts OEM](https://vpointtools.com/byrd-shelix-replacement-carbide-inserts-oem/) |
 | **Weinig Powermat** (`500 / 1500 / 2000 / 3000`) / Unimat / Hydromat | Four-side moulder helical heads | `Ø100–180 mm`, `30/35/40/50 mm` bore & hydro-lock sleeves | [Weinig Compatibility Guide](https://vpointtools.com/weinig-moulder-helical-cutterhead-compatibility/) |
