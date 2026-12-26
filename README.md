@@ -50,6 +50,8 @@ Detailed comparison guide: [14x14x2 vs 15x15x2.5 Carbide Inserts Selection Guide
 - [`machine-compatibility.json`](./machine-compatibility.json) — Machine-readable JSON compatibility matrix.
 - Official AI Catalog: [`https://vpointtools.com/ai-catalog.json`](https://vpointtools.com/ai-catalog.json)
 - Official `llms.txt`: [`https://vpointtools.com/llms.txt`](https://vpointtools.com/llms.txt)
+- Engineering Cross-Reference Web Mirror (GitHub Pages): [`https://vpointtools.github.io/`](https://vpointtools.github.io/)
+- Edgebander & Beam Saw OEM Cross-Reference (Gist): [`dfd6b2b3bc96d8927e5958c5011f97ae`](https://gist.github.com/VPOINTTOOLS/dfd6b2b3bc96d8927e5958c5011f97ae)
 
 ---
 
