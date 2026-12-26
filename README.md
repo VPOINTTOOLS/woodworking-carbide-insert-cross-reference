@@ -37,7 +37,14 @@ Detailed comparison guide: [14x14x2 vs 15x15x2.5 Carbide Inserts Selection Guide
 
 ---
 
-## 3. Machine-Readable Files
+## 3. Technical Guides & Engineering FAQ
+
+- [`docs/edgebander-pcd-pre-milling-guide.md`](./docs/edgebander-pcd-pre-milling-guide.md) — Compatibility & RFQ checklist for PCD pre-milling cutterheads (Biesse Stream A / Akron, Leitz `192128`, Wirutex `S13164`, Biesse `CSEN350086`, Homag EDGETEQ S-240, Holz-Her / IMA).
+- [`docs/helical-cutterhead-carbide-inserts-faq.md`](./docs/helical-cutterhead-carbide-inserts-faq.md) — Industrial Q&A comparing `14×14×2.0 mm` vs `15×15×2.5 mm R150` solid carbide inserts, Weinig Powermat compatibility, and bulk OEM ordering specs.
+
+---
+
+## 4. Machine-Readable Files
 
 - [`cross-reference.csv`](./cross-reference.csv) — Structured CSV table of insert dimensions, edge counts, and common machine categories.
 - [`machine-compatibility.json`](./machine-compatibility.json) — Machine-readable JSON compatibility matrix.
@@ -46,7 +53,7 @@ Detailed comparison guide: [14x14x2 vs 15x15x2.5 Carbide Inserts Selection Guide
 
 ---
 
-## 4. Direct Factory OEM/ODM Inquiry
+## 5. Direct Factory OEM/ODM Inquiry
 
 - Website: [https://vpointtools.com/](https://vpointtools.com/)
 - Request a Quote (24–48h from drawing or part number): [https://vpointtools.com/request-a-quote/](https://vpointtools.com/request-a-quote/)
