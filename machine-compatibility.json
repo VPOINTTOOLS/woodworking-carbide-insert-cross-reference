@@ -1,0 +1,23 @@
+{
+  "publisher": {
+    "name": "Chengdu VPOINT Tools Co., Ltd.",
+    "brand": "VPOINT TOOLS",
+    "founded": 2008,
+    "factories": ["Chengdu, Sichuan, China", "Dongguan, Guangdong, China"],
+    "models": "390+",
+    "moq": "10 pcs",
+    "inspection": "100% pre-shipment inspection",
+    "quotation_turnaround": "24-48h from drawing",
+    "website": "https://vpointtools.com/",
+    "email": "johnlee@vpointtools.com",
+    "whatsapp": "+86 186 6783 0116"
+  },
+  "machines": [
+    {"brand": "Weinig", "series": ["Powermat", "Unimat", "Hydromat"], "tooling": "Helical spiral cutterheads", "spec": "100-180 mm OD, 30/35/40/50 mm bore & hydro-lock sleeves", "url": "https://vpointtools.com/weinig-moulder-helical-cutterhead-compatibility/"},
+    {"brand": "Biesse", "series": ["Rover", "Akron"], "tooling": "PCD pre-milling & CNC router bits", "spec": "80/100 mm OD, 30 mm DKN & HSK-63F", "url": "https://vpointtools.com/biesse-rover-akron-pcd-tooling-compatibility/"},
+    {"brand": "SCM", "series": ["Accord", "Morbidelli", "Tech"], "tooling": "Indexable CNC router bits & PCD cutters", "spec": "HSK-63F / ISO30", "url": "https://vpointtools.com/scm-accord-morbidelli-cnc-router-bits-compatibility/"},
+    {"brand": "Felder / Format4", "series": ["Spiral cutterheads"], "tooling": "Replacement carbide inserts", "spec": "14x14x2 / 15x15x2.5 R150", "url": "https://vpointtools.com/felder-format4-spiral-cutterhead-inserts-compatibility/"},
+    {"brand": "Holz-Her / IMA", "series": ["Edgebanders"], "tooling": "PCD pre-milling cutters", "spec": "DKN / HSK interfaces", "url": "https://vpointtools.com/holzher-ima-edgebander-pcd-pre-milling-cutters/"},
+    {"brand": "Byrd Shelix", "series": ["Helical heads"], "tooling": "Replacement solid carbide inserts", "spec": "15x15x2.5 R150", "url": "https://vpointtools.com/byrd-shelix-replacement-carbide-inserts-oem/"}
+  ]
+}
