@@ -1,11 +1,11 @@
-sku,product_name,official_url
+sku,name,url
 VPT-7432,VPOINT Spoilboard Surfacing Router Cutter With Inserts,https://vpointtools.com/products/spoilboard-surfacing-router-cutter-with-insert.html
-VPT-7433,"CNC Insert Carbide 3 Flute Heavy Duty Spoilboard Plunging, Surfacing, Planing, Flycutter &#038; Slab Leveler Router Bit",https://vpointtools.com/products/cnc-spoilboard-surfacing-router-bit.html
+VPT-7433,3-Flute Insert Carbide Spoilboard Surfacing Router Bit,https://vpointtools.com/products/cnc-spoilboard-surfacing-router-bit.html
 VPT-7434,2+2 Flutes Carbide Inserts Slab Flattening Router Bit,https://vpointtools.com/products/2-2-carbide-inserts-slab-flattening-router-bit.html
 VPT-7435,2+2 Flutes Cleaning Bottom Router Bit Wood with Insert,https://vpointtools.com/products/2-2-flutes-cleaning-bottom-router-bit-wood-with-carbide-insert.html
-VPT-7436,VPOINT 4 Flutes Spoilboard Surfacing Router Bit with Carbide Blade,https://vpointtools.com/products/4-flutes-spoilboard-surfacing-router-bit-with-carbide-blade.html
+VPT-7436,4-Flute Insert Carbide Spoilboard Surfacing Router Bit,https://vpointtools.com/products/4-flutes-spoilboard-surfacing-router-bit-with-carbide-blade.html
 VPT-7437,VPOINT 3 Flute Spoilboard Surfacing Router Bits With Inserts,https://vpointtools.com/products/3-flute-spoilboard-surfacing-router-bits-with-inserts.html
-VPT-7438,VPOINT 2 Flutes Slab Leveler &#038;amp,https://vpointtools.com/products/2-flutes-slab-leveler-surface-planer-bit.html
+VPT-7438,VPOINT 2 Flutes Slab Leveler & Surface Planer Bit,https://vpointtools.com/products/2-flutes-slab-leveler-surface-planer-bit.html
 VPT-7439,VPOINT 2 Flutes CNC Slab Flattening Router Bit,https://vpointtools.com/products/2-flutes-cnc-slab-flattening-router-bit.html
 VPT-7440,VPOINT 2 Flutes CNC Spoilboard Surfacing Router Bit,https://vpointtools.com/products/2-flutes-cnc-spoilboard-surfacing-router-bit.html
 VPT-7441,Radius Corner Round Router Bit with Insert,https://vpointtools.com/products/corner-round-router-bit-with-insert.html
@@ -17,7 +17,7 @@ VPT-7449,CNC Insert V-Groove 60 Deg Router Bits,https://vpointtools.com/products
 VPT-7451,90°/120° V-Groove Signmaking CNC Router Cutter,https://vpointtools.com/products/90-120-v-groove-signmaking-cnc-router-cutter.html
 VPT-7452,90 Degree V Groove Signmaking Router Bit,https://vpointtools.com/products/2-flutes-90-degree-v-groove-insert-router-bit.html
 VPT-7453,90 Degree V-Sharp Insert Replaceable Router Bits,https://vpointtools.com/products/90-degree-v-sharp-insert-replaceable-router-bits.html
-VPT-7454,60 Degree V-Sharp CNC Slotting Router Bit,https://vpointtools.com/products/60-degree-v-sharp-cnc-slotting-router-bit.html
+VPT-7454,60° V-Groove CNC Slotting Router Bit (V-Sharp),https://vpointtools.com/products/60-degree-v-sharp-cnc-slotting-router-bit.html
 VPT-7455,60 Degree V-Groove Carbide Insert Wood CNC Router Bits,https://vpointtools.com/products/60-degree-v-groove-carbide-insert-wood-cnc-router-bits.html
 VPT-7456,45 Degree V-Groove Chamfer Router Bit With Carbide Insert,https://vpointtools.com/products/45-degree-v-groove-chamfer-router-bit-with-carbide-insert.html
 VPT-7457,VPOINT 90 Degree V Groove Router Bits With Carbide Inserts Knives,https://vpointtools.com/products/cnc-90-degree-v-router-bits.html
@@ -25,7 +25,7 @@ VPT-7459,Bottom Bearing Flush Trim Router Bits With Inserts,https://vpointtools.
 VPT-7460,Double Bearings Flush Trim Router Bit with Carbide Inserts,https://vpointtools.com/products/double-bearings-flush-trim-router-bit-with-carbide-inserts.html
 VPT-7461,Double Bearings Spiral Flush Trim Router Bit 3 Holes,https://vpointtools.com/products/double-bearings-spiral-flush-trim-router-bit-3-holes.html
 VPT-7462,Double Bearings Spiral Flush Trim Router Bit 2 holes,https://vpointtools.com/products/double-bearings-spiral-flush-trim-pattern-template-router-bit.html
-VPT-7463,REPLACEABLE KNIFE FLUSH TRIM ROUTER BIT WITH DOUBLE BEARING &#8211; 2 KNIFE,https://vpointtools.com/products/replaceable-knife-flush-trim-router-bit.html
+VPT-7463,"Replaceable Insert Flush Trim Router Bit, Double Bearing",https://vpointtools.com/products/replaceable-knife-flush-trim-router-bit.html
 VPT-7464,Top Bearing Straight Pattern Router Bit with Insert,https://vpointtools.com/products/top-bearing-straight-pattern-router-bit-with-insert.html
 VPT-7465,Top Bearing Flush Trim Router Bit With Inserts,https://vpointtools.com/products/top-bearing-flush-trim-router-bit-with-inserts.html
 VPT-7467,Straight Flush Trim Router Bit Without Bearing,https://vpointtools.com/products/inserts-straight-flush-trim-router-bit-without-bearing.html
@@ -35,16 +35,16 @@ VPT-7474,CNC Spiral Bottom Milling Cutter,https://vpointtools.com/products/cnc-s
 VPT-7475,Spiral Flush Trim Router Bit with Double Bearing,https://vpointtools.com/products/spiral-flush-trim-router-bit-with-double-bearing.html
 VPT-7477,50x12x1.7-35° 3 Holes Indexable Carbide Knives,https://vpointtools.com/products/50x12x1-7mm-indexable-carbide-knives.html
 VPT-7478,22x19x2mm Triangle Replacement Carbide Insert,https://vpointtools.com/products/22x19x2mm-triangle-replacement-carbide-insert.html
-VPT-7480,14.33&#215;14.33&#215;2.0mm-50° Indexable Knives 2-Edge,https://vpointtools.com/products/14-33x14-33x2-0mm-50-indexable-knives-2-edge.html
+VPT-7480,14.33x14.33x2.0mm-50° Indexable Knives 2-Edge,https://vpointtools.com/products/14-33x14-33x2-0mm-50-indexable-knives-2-edge.html
 VPT-7481,60x12x1.5-35° Indexable Carbide Inserts,https://vpointtools.com/products/60x12x1-5-35-indexable-carbide-inserts.html
 VPT-7482,30x12x1.5mm-35° 2-Edge Indexable Carbide Inserts,https://vpointtools.com/products/30x12x1-5mm-35-2-edge-indexable-carbide-inserts.html
 VPT-7483,40x12x1.5mm-35° 2-Edge Indexable Carbide Inserts,https://vpointtools.com/products/40x12x1-5mm-35-2-edge-indexable-carbide-inserts.html
 VPT-7485,12x12x1.5mm 35° Indexable Knives,https://vpointtools.com/products/12x12x1-5mm-35-indexable-knives.html
 VPT-7487,12x12x2.2mm 35° Indexable Knives,https://vpointtools.com/products/12x12x2-2mm-35-indexable-knives.html
-VPT-7488,13.8&#215;13.8&#215;2.5mm Indexable Knives,https://vpointtools.com/products/13-8x13-8x2-5mm-indexable-knives.html
+VPT-7488,13.8x13.8x2.5mm Indexable Knives,https://vpointtools.com/products/13-8x13-8x2-5mm-indexable-knives.html
 VPT-7489,15x15x2.5mm-30° R150 Indexable Knives,https://vpointtools.com/products/15x15x2-5mm-30-r150-indexable-knives.html
 VPT-7490,15x15x2.5mm-30° R150 4R0.5 Indexable Knives,https://vpointtools.com/products/15x15x2-5mm-30-r150-4r0-5-indexable-knives.html
-VPT-7491,14.3&#215;14.3&#215;2.0mm-50° Indexable Knives 2-Edge,https://vpointtools.com/products/14-3x14-3x2-0mm-50-indexable-knives-2-edge.html
+VPT-7491,14.3x14.3x2.0mm-50° Indexable Knives 2-Edge,https://vpointtools.com/products/14-3x14-3x2-0mm-50-indexable-knives-2-edge.html
 VPT-7492,50x12x1.5-35° Indexable Carbide Inserts,https://vpointtools.com/products/50x12x1-5-35-indexable-carbide-inserts.html
 VPT-7493,14x14x2-30° Indexable Knives,https://vpointtools.com/products/14x14x2-30-indexable-knives.html
 VPT-7494,Wood Lathe Chisel Set For Woodturning,https://vpointtools.com/products/wood-lathe-chisel-set-for-woodturning.html
@@ -63,16 +63,16 @@ VPT-7507,Long Drill Bits For Wood Deep Hole,https://vpointtools.com/products/car
 VPT-7508,CNC Carbide Blind Drill Bits for Wood,https://vpointtools.com/products/cnc-carbide-blind-brill-bits-for-wood.html
 VPT-7509,Through Hole Dowel Boring Drill Bit,https://vpointtools.com/products/through-hole-boring-drill-bit.html
 VPT-7510,CNC Hinge Boring Bits For Wood,https://vpointtools.com/products/cnc-hinge-boring-bits-for-wood.html
-VPT-7511,Wholesale Price Solid Carbide Hinge Boring Bits for Wood Engraving,https://vpointtools.com/products/wholesale-hinge-boring-bits-227512-693840.html
-VPT-7512,High-Efficiency Wholesale Price Solid Carbide Hinge Boring Bits for Wood Engraving,https://vpointtools.com/products/high-efficiency-wholesale-price-solid.html
+VPT-7511,"Solid Carbide Hinge Boring Bits (Ø3–12 mm, CNC Boring)",https://vpointtools.com/products/wholesale-hinge-boring-bits-227512-693840.html
+VPT-7512,Solid Carbide Hinge Boring Bits for Woodworking CNC,https://vpointtools.com/products/high-efficiency-wholesale-price-solid.html
 VPT-7513,300x60x2mm Heavy Duty Tungsten Carbide Scraper,https://vpointtools.com/products/carbide-heavy-duty-paint-scraper.html
-VPT-7514,Paint Carbide Scraper Blades Heavy Duty 2&#8243; Double Edge Carbide Tungsten Replacement Scraper,https://vpointtools.com/products/paint-carbide-scraper-blades-heavy.html
-VPT-7516,12&#215;14.5x2mm L/R Radius Profile Knives,https://vpointtools.com/products/12x14-5x2mm-l-r-radius-profile-knives.html
+VPT-7514,"Heavy-Duty 2"" Double-Edge Carbide Paint Scraper Blades",https://vpointtools.com/products/paint-carbide-scraper-blades-heavy.html
+VPT-7516,12x14.5x2mm L/R Radius Profile Knives,https://vpointtools.com/products/12x14-5x2mm-l-r-radius-profile-knives.html
 VPT-7517,22.32x14x2mm Radius Profile Knives,https://vpointtools.com/products/22-32x14x2mm-radius-profile-knives.html
 VPT-7519,16x17x2mm L/R Carbide Profile Knife,https://vpointtools.com/products/16x17x2mm-left-right-l-r-carbide-profile-knife.html
-VPT-7522,12.7&#215;12.7x3mm Carbide Radius Scraper Knives,https://vpointtools.com/products/12-7x12-7x3mm-carbide-radius-scraper-knives.html
+VPT-7522,12.7x12.7x3mm Carbide Radius Scraper Knives,https://vpointtools.com/products/12-7x12-7x3mm-carbide-radius-scraper-knives.html
 VPT-7523,20x12x2mm Carbide Radius Profile Knives,https://vpointtools.com/products/20x12x2mm-carbide-radius-profile-knives.html
-VPT-7524,16&#215;17.5&#215;2 Carbide Radius Profile Knives,https://vpointtools.com/products/16x17-5x2-carbide-radius-profile-knives.html
+VPT-7524,16x17.5x2 Carbide Radius Profile Knives,https://vpointtools.com/products/16x17-5x2-carbide-radius-profile-knives.html
 VPT-7525,TCT Planer Knife/HSS SERRATED KNIVES For Hardwood,https://vpointtools.com/products/tungsten-carbide-planer-knife.html
 VPT-7526,Cold Saw for High Carbon Steel Cutting,https://vpointtools.com/products/cold-saw-for-high-carbon-steel-cutting.html
 VPT-7527,Cold Saw Blades For Cutting Medium and Low Carbon Steel,https://vpointtools.com/products/cold-saw-blades-for-cutting-medium-and-low-carbon-steel.html
@@ -87,7 +87,7 @@ VPT-7545,Small Pressure Block Heavy Cutting Spiral Cutterhead For Wood,https://v
 VPT-7549,King Spiral Cutter Head with Indexable Knives,https://vpointtools.com/products/king-spiral-cutter-head-with-indexable-knives.html
 VPT-7552,Heavy Duty Helical Spiral Cutter Head,https://vpointtools.com/products/heavy-duty-helical-spiral-cutter-head.html
 VPT-7555,Light Duty Helical Spiral Cutter Head,https://vpointtools.com/products/light-duty-helical-spiral-cutter-head.html
-VPT-7556,A cutter head is a tool used in various industrial,https://vpointtools.com/products/a-cutter-head-is-a-tool-used-in-various-industrial.html
+VPT-7556,CNC Spiral Cutterhead with Indexable Inserts — 100–180 mm,https://vpointtools.com/products/cnc-spiral-cutterhead-indexable-inserts.html
 VPT-7557,PCD Fiberboard Saw Blade Fiber Cement Saw Blade,https://vpointtools.com/products/pcd-fiberboard-saw-blade-fiber-cement-saw-blade.html
 VPT-7559,PCD Ripping Circular Saw Blade,https://vpointtools.com/products/pcd-ripping-circular-saw-blade.html
 VPT-7561,PCD Diamond Electrical Saw Blade,https://vpointtools.com/products/diamond-electrical-saw-blade.html
@@ -101,14 +101,14 @@ VPT-7581,PCD Diamond Bottom Cleaning Straight Router Bits,https://vpointtools.co
 VPT-7582,PCD Diamond Straight Flat Router Bit,https://vpointtools.com/products/pcd-diamond-straight-flat-router-bit.html
 VPT-7593,Carbide Circular Slitter Knives For Corrugated Board,https://vpointtools.com/products/carbide-circular-slitter-knives-for-corrugated-board.html
 VPT-7596,Carbide Slitter Knives 90x22x1.5mm,https://vpointtools.com/products/carbide-slitter-knives-90x22x1-5mm.html
-VPT-7597,ZUND Knife Z11,https://vpointtools.com/products/zund-knife-z11-110271-131292-005270.html
-VPT-7598,ZUND Knife Z11,https://vpointtools.com/products/zund-knife-z11-110271-131292-005270-2.html
+VPT-7597,ZUND Knife Z11 Oscillating Blade,https://vpointtools.com/products/zund-knife-z11-110271-131292-005270.html
+VPT-7598,ZUND Knife Z11-2 Oscillating Blade,https://vpointtools.com/products/zund-knife-z11-110271-131292-005270-2.html
 VPT-7599,ZUND Knife Z10,https://vpointtools.com/products/zund-knife-z10-110271.html
 VPT-7600,ZUND Knife Z1,https://vpointtools.com/products/zund-knife-z1.html
 VPT-7601,"Decagonal Knives ZUND , iEcho, Esko KNIVES Z50 Ø25mm",https://vpointtools.com/products/decagonal-knives-zund-knives-z50-25mm.html
-VPT-7602,Zund Vibrating Knife Oscillating Tungsten Blade Digital Cutting Z10 Z21 Z53,https://vpointtools.com/products/zund-vibrating-knife-oscillating-tungsten.html
-VPT-7603,Double Cut Carbide Rotary Burr Set-10 Pcs 1/4&#8243; Shank,https://vpointtools.com/products/double-cut-carbide-rotary-burr-set-10-pcs-1-4-shank.html
-VPT-7604,1/4&#8221; Shank 8pcs Double Cut Solid Carbide Rotary Burr Bits Set,https://vpointtools.com/products/1-4-shank-8pcs-double-cut-solid-carbide-rotary-burr-set.html
+VPT-7602,Zund Z10/Z21/Z53 Oscillating Tungsten Carbide Blades,https://vpointtools.com/products/zund-vibrating-knife-oscillating-tungsten.html
+VPT-7603,"Double Cut Carbide Rotary Burr Set-10 Pcs 1/4"" Shank",https://vpointtools.com/products/double-cut-carbide-rotary-burr-set-10-pcs-1-4-shank.html
+VPT-7604,1/4'' Shank 8pcs Double Cut Solid Carbide Rotary Burr Bits Set,https://vpointtools.com/products/1-4-shank-8pcs-double-cut-solid-carbide-rotary-burr-set.html
 VPT-7605,Carbide Step End Mill,https://vpointtools.com/products/carbide-step-end-mill.html
 VPT-7606,Two Flutes Spiral Square End Mill,https://vpointtools.com/products/two-flutes-square-end-mill.html
 VPT-7607,Two Flutes Spiral End Mill,https://vpointtools.com/products/two-flute-spiral-end-mill.html
@@ -122,17 +122,16 @@ VPT-7622,Tenon Cutter Head With Single Saw Blade,https://vpointtools.com/product
 VPT-7624,CNC Tenon Insert Cutter Head,https://vpointtools.com/products/cnc-tenon-insert-cutter-head.html
 VPT-7626,Finger Joint Cutter 160x50x4 2T Universal Series,https://vpointtools.com/products/160x50x4-2t-finger-joint-cutter.html
 VPT-7629,Pre Milling Cutters PCD inserts,https://vpointtools.com/products/pre-milling-cutters-pcd-inserts.html
-VPT-8349,Wholesale Price Solid Carbide Hinge Boring Bits for Wood Engraving,https://vpointtools.com/products/wholesale-price-solid-carbide-hinge-boring-bits-for-wood-engraving.html
-VPT-10797,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-101.html
+VPT-10797,Diamond Performance Router Ø8–25 mm,https://vpointtools.com/products/diamond-performance-router-101.html
 VPT-10798,Spiral Lock Hole Knife,https://vpointtools.com/products/spiral-lock-hole-knife.html
 VPT-10801,PCD Diamond Spiral Router Bits Z3+3,https://vpointtools.com/products/pcd-diamond-spiral-router-bits-z3-3.html
 VPT-10802,PCD Diamond Spiral Router Bits Z2+2,https://vpointtools.com/products/pcd-diamond-spiral-router-bits-z2-2.html
 VPT-10803,PCD DIAMOND Spiral Milling Cutter Z1+1,https://vpointtools.com/products/pcd-diamond-spiral-milling-cutter-z1-1.html
-VPT-10829,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-96.html
-VPT-10830,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-95.html
-VPT-10831,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-94.html
-VPT-10832,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-93.html
-VPT-10833,Diamond Proformance Router,https://vpointtools.com/products/diamond-proformance-router-102.html
+VPT-10829,"Diamond Performance Router Ø12–25 mm, Cut 25–48",https://vpointtools.com/products/diamond-performance-router-96.html
+VPT-10830,Diamond Performance Router Ø12–20 mm,https://vpointtools.com/products/diamond-performance-router-95.html
+VPT-10831,Diamond Performance Router Ø6–15 mm,https://vpointtools.com/products/diamond-performance-router-94.html
+VPT-10832,Diamond Performance Router Ø12–18 mm,https://vpointtools.com/products/diamond-performance-router-93.html
+VPT-10833,"Diamond Performance Router Ø12–25 mm, Cut 14–50",https://vpointtools.com/products/diamond-performance-router-102.html
 VPT-10834,Diamond Flat Router,https://vpointtools.com/products/diamond-flat-router.html
 VPT-10835,Diamond Cleaning Bottom Bit,https://vpointtools.com/products/diamond-cleaning-bottom-bit.html
 VPT-10836,Diamond Straight Bit-Cleaning Bottom,https://vpointtools.com/products/diamond-straight-bit-cleaning-bottom.html
@@ -144,42 +143,42 @@ VPT-10841,Diamond Beveled Edge Knife,https://vpointtools.com/products/diamond-be
 VPT-10842,Diamond V-shaped knife,https://vpointtools.com/products/diamond-v-shaped-knife.html
 VPT-10843,Slottingsaw Small Clamp Handle,https://vpointtools.com/products/slottingsaw-small-clamp-handle.html
 VPT-10844,Tenon Joint Knife,https://vpointtools.com/products/tenon-joint-knife.html
-VPT-10845,Fastener Knife,https://vpointtools.com/products/fastener-knife.html
+VPT-10845,"Lock-Hole & Tenoning Cutters — Scoring, Tenon & Buckle Heads",https://vpointtools.com/products/lock-hole-tenoning-cutters.html
 VPT-10846,Locking Holeknifefortenoning Machine,https://vpointtools.com/products/locking-holeknifefortenoning-machine.html
 VPT-10847,Four Teeth Edgesealing Knife,https://vpointtools.com/products/four-teeth-edgesealing-knife.html
 VPT-10848,Detachable Chamfering Knife,https://vpointtools.com/products/detachable-chamfering-knife.html
 VPT-10853,TCT Saw Blades,https://vpointtools.com/products/tct-saw-blades.html
-VPT-10856,Saw Blade,https://vpointtools.com/products/saw-blade.html
-VPT-10857,Pcd-Sawblades,https://vpointtools.com/products/pcd-sawblades.html
+VPT-10856,PCD Saw Blade — 150–250 mm Diameter & Tooth Guide,https://vpointtools.com/products/saw-blade.html
+VPT-10857,PCD Circular Saw Blade for Panel Sizing — 150–250 mm,https://vpointtools.com/products/pcd-sawblades.html
 VPT-10858,Solid Woodalloy Sawblades,https://vpointtools.com/products/solid-woodalloy-sawblades.html
 VPT-10864,Aluminum Blade/Diamond Saw Blade,https://vpointtools.com/products/aluminum-blade-diamond-saw-blade.html
 VPT-10871,Diamond Slotting Knife,https://vpointtools.com/products/diamond-slotting-knife.html
 VPT-10872,Diamond Lamello Slotting Knife,https://vpointtools.com/products/diamond-lamello-slotting-knife.html
-VPT-10873,Diamond Raising Cutter For Floor,https://vpointtools.com/products/diamond-raising-cutter-for-floor.html
-VPT-10874,Diamond Raising Cutter For Floor,https://vpointtools.com/products/diamond-raising-cutter-for-floor-109.html
-VPT-10875,Diamond Raising Cutter For Floor,https://vpointtools.com/products/diamond-raising-cutter-for-floor-2.html
-VPT-10876,Grooveand Tonguejoint Cutters,https://vpointtools.com/products/grooveand-tonguejoint-cutters.html
+VPT-10873,Diamond Raising Cutter Ø160-285mm,https://vpointtools.com/products/diamond-raising-cutter-for-floor.html
+VPT-10874,Diamond Raising Cutter Two-Tier Ø160-250mm,https://vpointtools.com/products/diamond-raising-cutter-for-floor-109.html
+VPT-10875,Diamond Raising Cutter Ø150-180mm,https://vpointtools.com/products/diamond-raising-cutter-for-floor-2.html
+VPT-10876,PCD Tongue & Groove Cutter Sets — Ø180–250 mm,https://vpointtools.com/products/grooveand-tonguejoint-cutters.html
 VPT-10883,Edge Banding Machine Blade,https://vpointtools.com/products/edge-banding-machine-blade.html
-VPT-10884,Pre-Milling Cutters,https://vpointtools.com/products/pre-milling-cutters.html
-VPT-10885,Pre-Milling Cutters,https://vpointtools.com/products/pre-milling-cutters-115.html
+VPT-10884,PCD Pre-Milling Cutter 6-12 Teeth,https://vpointtools.com/products/pre-milling-cutters.html
+VPT-10885,PCD Pre-Milling Cutter Ø50-125mm,https://vpointtools.com/products/pre-milling-cutters-115.html
 VPT-10889,Rough/Fine Trimming Cutters,https://vpointtools.com/products/rough-fine-trimming-cutters.html
-VPT-10890,Rough/Fine Trimming Cutters,https://vpointtools.com/products/rough-fine-trimming-cutters-116.html
-VPT-10898,CNC Woodworking Tenon Cutter,https://vpointtools.com/products/cnc-woodworking-tenon-cutter.html
-VPT-10899,CNC Woodworking Tenon Cutter,https://vpointtools.com/products/cnc-woodworking-tenon-cutter-117.html
-VPT-10900,CNC Woodworking Tenon Cutter,https://vpointtools.com/products/cnc-woodworking-tenon-cutter-118.html
-VPT-10901,3012 Heavy Duty,https://vpointtools.com/products/3012-heavy-duty.html
-VPT-10902,Heavy Duty,https://vpointtools.com/products/heavy-duty.html
-VPT-10903,Light Duty,https://vpointtools.com/products/light-duty.html
-VPT-10904,Light Duty/ Heavy Duty,https://vpointtools.com/products/light-duty-heavy-duty.html
-VPT-10934,"T007 V-Series,3Z Nano coating,straight Bit price list",https://vpointtools.com/products/t007-v-series3z-nano-coatingstraight-bit-price-list.html
-VPT-10935,"T008 V-Series,3Z Nano coating,straight Bit price list",https://vpointtools.com/products/t008-v-series3z-nano-coatingstraight-bit-price-list.html
-VPT-10936,"T010 S-series 32,Nano coating composite spiral Bit price list",https://vpointtools.com/products/t010-s-series-32nano-coating-composite-spiral-bit-price-list.html
+VPT-10890,Rough & Fine Trimming Cutters (Model 116),https://vpointtools.com/products/rough-fine-trimming-cutters-116.html
+VPT-10898,CNC Woodworking Tenon Cutter — Wood Joinery,https://vpointtools.com/products/cnc-woodworking-tenon-cutter.html
+VPT-10899,CNC Woodworking Tenon Cutter (Model 117 — Door & Window),https://vpointtools.com/products/cnc-woodworking-tenon-cutter-117.html
+VPT-10900,CNC Woodworking Tenon Cutter (Model 118 — Frame & Sash),https://vpointtools.com/products/cnc-woodworking-tenon-cutter-118.html
+VPT-10901,3012 Heavy-Duty Helical Spiral Cutterhead with Indexable Knives,https://vpointtools.com/products/3012-heavy-duty.html
+VPT-10902,Heavy-Duty Helical Spiral Cutterhead with Indexable Knives,https://vpointtools.com/products/heavy-duty.html
+VPT-10903,Light-Duty Helical Spiral Cutterhead with Indexable Knives,https://vpointtools.com/products/light-duty.html
+VPT-10904,Helical Spiral Cutterhead — Light & Heavy Duty Range,https://vpointtools.com/products/light-duty-heavy-duty.html
+VPT-10934,T007 V-Series 3Z Nano-Coating Straight Bit,https://vpointtools.com/products/t007-v-series3z-nano-coatingstraight-bit-price-list.html
+VPT-10935,T008 V-Series 3Z Nano-Coating Straight Bit,https://vpointtools.com/products/t008-v-series3z-nano-coatingstraight-bit-price-list.html
+VPT-10936,T010 S-Series 32 Nano-Coating Composite Spiral Bit,https://vpointtools.com/products/t010-s-series-32nano-coating-composite-spiral-bit-price-list.html
 VPT-10937,Edgetooth Milling Cutter (Corn Milling Cutter),https://vpointtools.com/products/edgetooth-milling-cutter-corn-milling-cutter.html
 VPT-10938,Acrylic Wood Single Blade Spiral Milling Cutter,https://vpointtools.com/products/acrylic-wood-single-blade-spiral-milling-cutter.html
-VPT-10939,Acrylic Wood Single Blade Knife (Down Cutting),https://vpointtools.com/products/acrylic-wood-single-blade-knife-down-cutting.html
-VPT-10940,Acrylic Wood Single Blade Knife (Down Cutting),https://vpointtools.com/products/acrylic-wood-single-blade-knife-down-cutting-135.html
-VPT-10941,Two Blade Woodworking Straight Knife,https://vpointtools.com/products/two-blade-woodworking-straight-knife.html
-VPT-10942,Two Blade Woodworking Straight Knife,https://vpointtools.com/products/two-blade-woodworking-straight-knife-137.html
+VPT-10939,Acrylic Single Blade Down-Cut Knife Ø1-8mm,https://vpointtools.com/products/acrylic-wood-single-blade-knife-down-cutting.html
+VPT-10940,Acrylic Single Blade Down-Cut Knife Ø1-12mm,https://vpointtools.com/products/acrylic-wood-single-blade-knife-down-cutting-135.html
+VPT-10941,Two Blade Straight Knife 1020 Series,https://vpointtools.com/products/two-blade-woodworking-straight-knife.html
+VPT-10942,Two Blade Straight Knife 1017 Series,https://vpointtools.com/products/two-blade-woodworking-straight-knife-137.html
 VPT-10943,Two Bladed Woodworking Precision Knife,https://vpointtools.com/products/two-bladed-woodworking-precision-knife.html
 VPT-10944,Three Bladed Woodworking Precision Knife,https://vpointtools.com/products/three-bladed-woodworking-precision-knife.html
 VPT-10945,3Z Three Blade Woodworking Wave Blade Knife (Ful Wave Blade),https://vpointtools.com/products/3z-three-blade-woodworking-wave-blade-knife-ful-wave-blade.html
@@ -194,16 +193,16 @@ VPT-12658,PCD V Groove Bit,https://vpointtools.com/products/pcd-v-groove-bit.htm
 VPT-12660,PCD 45 Degree Chamfer Bit,https://vpointtools.com/products/pcd-45-degree-chamfer-bit.html
 VPT-12662,PCD Round Over Bit,https://vpointtools.com/products/pcd-round-over-bit.html
 VPT-12664,PCD Point Cutting Roundover Bit,https://vpointtools.com/products/pcd-point-cutting-roundover-bit.html
-VPT-12837,PCD Pre-Milling Cutter 80 &amp; 125 mm,https://vpointtools.com/products/pcd-pre-milling-cutter-80-125mm.html
+VPT-12837,PCD Pre-Milling Cutter 80 & 125 mm,https://vpointtools.com/products/pcd-pre-milling-cutter-80-125mm.html
 VPT-12838,80 mm PCD Pre-Milling Cutter for Edge Banders,https://vpointtools.com/products/80mm-pcd-pre-milling-cutter-for-edge-banders.html
 VPT-12839,100 mm PCD Pre-Milling Cutter for Edge Banders,https://vpointtools.com/products/100mm-pcd-pre-milling-cutter-for-edge-banders.html
 VPT-12840,Aluminum Body Pre-Milling Cutter with PCD Inserts,https://vpointtools.com/products/aluminum-body-pcd-pre-milling-cutter.html
 VPT-12841,PCD Rough Trimming Cutter for Edge Banders,https://vpointtools.com/products/pcd-rough-trimming-cutter-for-edge-banders.html
 VPT-12842,PCD Fine Trimming Cutter for Edge Banders,https://vpointtools.com/products/pcd-fine-trimming-cutter-for-edge-banders.html
-VPT-12843,PCD Rough &amp; Fine Trimming Tracking Cutter,https://vpointtools.com/products/pcd-rough-fine-tracking-cutter-set.html
+VPT-12843,PCD Rough & Fine Trimming Tracking Cutter,https://vpointtools.com/products/pcd-rough-fine-tracking-cutter-set.html
 VPT-12874,PCD Bottom Cleaning Router Bits,https://vpointtools.com/products/pcd-bottom-cleaning-router-bits.html
-VPT-12875,PCD Bowl &amp; Tray Bits,https://vpointtools.com/products/pcd-bowl-tray-bits.html
-VPT-12876,PCD Pierce &amp; Roundover Bit,https://vpointtools.com/products/pcd-pierce-roundover-bit.html
+VPT-12875,PCD Bowl & Tray Bits,https://vpointtools.com/products/pcd-bowl-tray-bits.html
+VPT-12876,PCD Pierce & Roundover Bit,https://vpointtools.com/products/pcd-pierce-roundover-bit.html
 VPT-12877,PCD Straight Bits With Bottom Tip,https://vpointtools.com/products/pcd-straight-bits-with-bottom-tip.html
 VPT-12895,PCD Compression Router Bit,https://vpointtools.com/products/pcd-compression-router-bit.html
 VPT-12896,PCD Spiral Router Bit Diamond Compression End Mill,https://vpointtools.com/products/pcd-spiral-router-bit-diamond-compression-end-mill.html
@@ -242,9 +241,9 @@ VPT-13041,PCD Slot Cutter,https://vpointtools.com/products/pcd-slotting-cutter.h
 VPT-13042,PCD Spiral Round-Bottom Router Bit,https://vpointtools.com/products/pcd-spiral-round-bottom-router-bit.html
 VPT-13043,PCD Straight Cutter Head,https://vpointtools.com/products/pcd-straight-cutter-head.html
 VPT-13044,PCD Straight Edge Trimming Cutter,https://vpointtools.com/products/pcd-straight-edge-trimming-cutter.html
-VPT-13390,Multi-Shape Aluminum Tooth Rotary Burr Set 1/4&#8243; Shank for Die Grinders,https://vpointtools.com/products/multi-shape-aluminum-tooth-rotary-burr-set-1-4-shank.html
+VPT-13390,"Multi-Shape Aluminum Tooth Rotary Burr Set 1/4"" Shank for Die Grinders",https://vpointtools.com/products/multi-shape-aluminum-tooth-rotary-burr-set-1-4-shank.html
 VPT-13392,Tungsten Carbide Single-Cut Rotary Burr (SA-SN Series),https://vpointtools.com/products/tungsten-carbide-single-cut-rotary-burr-sa-sn-series.html
-VPT-13394,Double Cut Tungsten Carbide Rotary Burrs (100% inspection before shipment),https://vpointtools.com/products/double-cut-tungsten-carbide-rotary-burrs-iso9001.html
+VPT-13394,Double Cut Tungsten Carbide Rotary Burrs,https://vpointtools.com/products/double-cut-tungsten-carbide-rotary-burrs-iso9001.html
 VPT-13396,"Oval Shape Tungsten Carbide Burrs, 6 mm Shank (SE Series)",https://vpointtools.com/products/oval-shape-tungsten-carbide-burr-6mm-shank-se.html
 VPT-13398,"Brazed Double Cut Rotary Files Carbide Burrs Set, 50,000 RPM",https://vpointtools.com/products/brazed-double-cut-rotary-files-carbide-burrs-set.html
 VPT-13400,"TiAlN Coated Carbide Rotary Burr, 3 x 6 mm (3X Life)",https://vpointtools.com/products/tialn-coated-carbide-rotary-burr-3x6mm.html
@@ -258,11 +257,11 @@ VPT-13511,"Tungsten Carbide Rotary Burrs Set, 6 mm Shank (Green Holder Series)",
 VPT-13513,6 mm Tree Shape Double Cut Rotary Burr (SF/SC/SG/SL/SM-5 Series),https://vpointtools.com/products/6mm-tree-shape-double-cut-rotary-burr-sf-series.html
 VPT-13515,"Long Shank Tungsten Carbide Burr, 10 Pieces (1/4 inch Tools)",https://vpointtools.com/products/long-shank-tungsten-carbide-burr-10pcs.html
 VPT-13517,"1/4 Inch Shank Burrs Tool Bit, 6 mm Double Cut Carving Grinder Bit",https://vpointtools.com/products/1-4-shank-6mm-double-cut-carving-burr.html
-VPT-13519,Factory High Quality 6 mm 1/4&#8243; Shank Diameter SF Series Carbide Burr,https://vpointtools.com/products/sf-series-6mm-shank-carbide-burr.html
+VPT-13519,"Factory High Quality 6 mm 1/4"" Shank Diameter SF Series Carbide Burr",https://vpointtools.com/products/sf-series-6mm-shank-carbide-burr.html
 VPT-13521,Taper Shape with Radius Tungsten Carbide Rotary Burr (Double Cut),https://vpointtools.com/products/taper-shape-radius-carbide-rotary-burr.html
 VPT-13523,"Customized Gold Coated Carbide Burr, Power Tool Grinding Head",https://vpointtools.com/products/gold-coated-carbide-burr-customized.html
 VPT-13525,"Power Tools Set, 6 mm Head 1/8 Shank Carving Metal Engraving Burrs",https://vpointtools.com/products/1-8-shank-carving-engraving-burr-set.html
-VPT-13527,"1/4 Shank Carving Cutting Grinding Drillling Polishing Tool, 12 mm Double Cut Burr (70 mm)",https://vpointtools.com/products/12mm-double-cut-carbide-burr-70mm.html
+VPT-13527,"1/4 Shank Carving Cutting Grinding Drilling Polishing Tool, 12 mm Double Cut Burr (70 mm)",https://vpointtools.com/products/12mm-double-cut-carbide-burr-70mm.html
 VPT-13529,"High Quality 6 mm 1/4 Rotary Files Bits, SB/SC/SD Series (Electric Burr Grinder)",https://vpointtools.com/products/sb-sc-sd-rotary-files-6mm-shank.html
 VPT-13531,"1/4 Die Grinder Diamond Burs, Sharpening Bits to Remove Burrs (DC Cut)",https://vpointtools.com/products/diamond-cut-die-grinder-burs.html
 VPT-13606,Integration Tungsten Carbide Burr Bits Set in Plastic Case,https://vpointtools.com/products/integration-carbide-burr-bits-plastic-case.html
@@ -280,15 +279,15 @@ VPT-13628,"SB-51M 3 mm Tungsten Carbide Burr Bits, 1/8 Shank Inverted Cone",http
 VPT-13675,"YG7 Tungsten Carbide Rotary Files, Customized 20-Piece Set",https://vpointtools.com/products/yg7-carbide-rotary-files-customized-set.html
 VPT-13677,"Precision Cutting Tungsten Carbide Burr Set, 10-Piece Blue Case",https://vpointtools.com/products/precision-cutting-carbide-burr-set.html
 VPT-13679,"20PC Double Cut Carbide Burr Set, 0.118 inch (3 mm) Heads",https://vpointtools.com/products/20pc-double-cut-carbide-burr-set-3mm.html
-VPT-13681,20PC Double Cut Burr Set &#8211; Full Shape Coverage at 3 mm,https://vpointtools.com/products/20pc-double-cut-burr-set-shape-coverage.html
+VPT-13681,20PC Double Cut Burr Set - Full Shape Coverage at 3 mm,https://vpointtools.com/products/20pc-double-cut-burr-set-shape-coverage.html
 VPT-13683,10 Pcs 1/8 inch Shank Double Cut 3X6 mm Tungsten Carbide Burr Set,https://vpointtools.com/products/10pcs-1-8-shank-double-cut-3x6mm.html
-VPT-13685,10pcs Double Cut 3&#215;6 mm Tungsten Carbide Rotary Burr Set with Foam Liner,https://vpointtools.com/products/10pcs-double-cut-3x6mm-foam-set.html
+VPT-13685,10pcs Double Cut 3x6 mm Tungsten Carbide Rotary Burr Set with Foam Liner,https://vpointtools.com/products/10pcs-double-cut-3x6mm-foam-set.html
 VPT-13687,"Tungsten Carbide Rotary Burr Set, 10 pcs, 3 mm Shank System",https://vpointtools.com/products/3mm-shank-carbide-burr-set-10pcs.html
 VPT-13689,Tungsten Carbide Rotary Burr Set 10 pcs with Display Stand,https://vpointtools.com/products/carbide-burr-set-display-stand.html
 VPT-13691,Tungsten Carbide Rotary Burr Set 10 pcs with Shape Code Chart,https://vpointtools.com/products/shape-coded-carbide-burr-set-10pcs.html
-VPT-13693,Tungsten Carbide Rotary Burr Set 10 pcs &#8211; Single and Double Cut Mix,https://vpointtools.com/products/single-double-cut-burr-set-comparison.html
+VPT-13693,Tungsten Carbide Rotary Burr Set 10 pcs - Single and Double Cut Mix,https://vpointtools.com/products/single-double-cut-burr-set-comparison.html
 VPT-13695,10pcs 1/8 inch Shank Yellow Coating Tungsten Carbide Burr Set,https://vpointtools.com/products/yellow-coating-carbide-burr-set-1-8.html
-VPT-13697,"10pcs 1/8 inch Shank Tungsten Carbide Burr Set, 3&#215;6 mm Heads",https://vpointtools.com/products/1-8-shank-carbide-burr-set-3x6-heads.html
+VPT-13697,"10pcs 1/8 inch Shank Tungsten Carbide Burr Set, 3x6 mm Heads",https://vpointtools.com/products/1-8-shank-carbide-burr-set-3x6-heads.html
 VPT-13780,"Tipped Die Grinder Deburring Bits, SH Type (R/L Cut)",https://vpointtools.com/products/tipped-die-grinder-deburring-bits-sh-type.html
 VPT-13782,"Flame-Shaped Tungsten Carbide Burr, Die Grinder Bit 6 mm",https://vpointtools.com/products/flame-shaped-tungsten-carbide-burr-6mm-ball-head.html
 VPT-13784,"Weld Rough Edges Flame Carbide Burr, Polishing-Ready Finish",https://vpointtools.com/products/weld-rough-edges-flame-carbide-burr.html
@@ -299,8 +298,8 @@ VPT-13792,"Professional Die Grinder Bits, Carbide Deburring Flame Heads",https:/
 VPT-13794,"High Performance Rotary Deburring Bits, Single-Cut Flame Heads",https://vpointtools.com/products/high-performance-single-cut-flame-burrs.html
 VPT-13796,"Tungsten Carbide High-Speed Rotary Tool Drill Bits, Flame Class",https://vpointtools.com/products/high-speed-tungsten-carbide-rotary-drill.html
 VPT-13798,"Solid Carbide Rotary File Set, Silver Color, F1225 for Dental Lab",https://vpointtools.com/products/solid-carbide-rotary-file-dental-lab-f1225.html
-VPT-13800,"SH Carbide Burs &#8211; Flame, the Code Decoded",https://vpointtools.com/products/sh-carbide-burs-flame-code.html
-VPT-13802,"Polishing, Grinding and Engraving Flame Carbide Burr &#8211; One Head, Three Jobs",https://vpointtools.com/products/polishing-grinding-engrave-flame-burr.html
+VPT-13800,"SH Carbide Burs - Flame, the Code Decoded",https://vpointtools.com/products/sh-carbide-burs-flame-code.html
+VPT-13802,"Polishing, Grinding and Engraving Flame Carbide Burr - One Head, Three Jobs",https://vpointtools.com/products/polishing-grinding-engrave-flame-burr.html
 VPT-13836,YG8 Tungsten Carbide Cemented Tips Cone Burr Set,https://vpointtools.com/products/yg8-tungsten-carbide-cemented-tips-cone-burr-set.html
 VPT-13838,"60 Degrees Cone Carbide Burr, SJ Type Die Grinder Bit",https://vpointtools.com/products/60-degrees-cone-carbide-burr-sj.html
 VPT-13840,"High Purity Solid Carbide Cone Burr, Silver Finish Rotary File",https://vpointtools.com/products/high-purity-solid-carbide-cone-burr.html
